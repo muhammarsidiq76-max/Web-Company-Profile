@@ -1,0 +1,15 @@
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+.hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.78)), url(../../assets/img/hero.jpg);
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.projects img {
+  height: 250px;
+}
