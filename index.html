@@ -35,12 +35,13 @@
 
     <!-- css -->
     <link rel="stylesheet" href="dist/css/style.css" />
+    <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <!-- navbar -->
     <nav class="navbar navbar-expand-lg fixed-top">
       <div class="container text-white">
-        <a class="navbar-brand fw-bold fs-4 text-white" href="#">Expro.</a>
+        <a class="navbar-brand fw-bold fs-4 text-white" href="#">Expro</a>
         <button
           class="navbar-toggler"
           type="button"
@@ -58,16 +59,16 @@
               <a class="nav-link active text-white d-flex p-2 bd-highlight rounded" aria-current="page" href="#">Home</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link mx-1 text-white d-flex p-2 bd-highlight rounded" href="#">About</a>
+              <a class="nav-link mx-1 text-white d-flex p-2 bd-highlight rounded" href="#about">About</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link mx-1 text-white d-flex p-2 bd-highlight rounded" href="#">Project</a>
+              <a class="nav-link mx-1 text-white d-flex p-2 bd-highlight rounded" href="#project">Project</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link mx-1 text-white d-flex p-2 bd-highlight rounded" href="#">Service</a>
+              <a class="nav-link mx-1 text-white d-flex p-2 bd-highlight rounded" href="#services">Service</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link mx-1 text-white d-flex p-2 bd-highlight rounded" href="#">FAQ</a>
+              <a class="nav-link mx-1 text-white d-flex p-2 bd-highlight rounded" href="#FAQ">FAQ</a>
             </li>
           </ul>
 
@@ -90,8 +91,7 @@
               Membangun Sebuah Project Bangunan
             </h1>
             <p>
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit. Soluta,
-              minus.
+             Membangun proyek bangunan bersama, mewujudkan impian dan kualitas terbaik.
             </p>
             <button
               class="btn btn-primary btn-lg rounded-1 m-2 text-white fw-bold"
@@ -108,7 +108,7 @@
     </div>
     <!-- hero -->
     <!-- about -->
-    <div class="about">
+    <div class="about" id="about">
     <div class="container-fluid">
       <div class="row">
         <div class="col text-white text-center py-4 bg-dark ">
@@ -132,40 +132,338 @@
       </div>
     </div>
     </div>
-    
-    <div class="Project">
+
+    <div class="project" id="project">
       <div class="container">
         <div class="row">
           <div class="col text-center">
             <h1 class="fw-bold mb-4">Detail Project <br />yang Telah disediakan</h1>
           </div>
         </div>
-         <div class="row d-flex row-cols-lg-3 row col-1">
+         <div class="row row-cols-1 row-cols-md-3 g-4">
           <div class="col">
-            <img src="assets/img/projects/projects-1.jpg" class="d flex">
-            <h1 class="fw-bold mt-3 mb-2">House</h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis, velit?</p>
-            <div class="col">
-              <img src="assets/img/projects/projects-2.jpg" class="d flex">
-               <h1 class="fw-bold mt-3 mb-2">Restaurant</h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis, velit?</p>
-            <div class="col">
-                <img src="assets/img/projects/projects-3.jpg" class="d flex">
-                 <h1 class="fw-bold mt-3 mb-2">Apartement</h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis, velit?</p>
+            <a href="assets/img/projects/projects-1.jpg" target="_blank">
+              <img src="assets/img/projects/projects-1.jpg" class="img-fluid rounded" style="cursor:pointer;">
+            </a>
+            <h3 class="fw-bold mt-3 mb-2">House</h3>
+            <p>Rumah adalah tempat hati berlabuh dan penuh kenangan</p>
+          </div>
+          <div class="col">
+            <a href="assets/img/projects/projects-2.jpg" target="_blank">
+              <img src="assets/img/projects/projects-2.jpg" class="img-fluid rounded" style="cursor:pointer;">
+            </a>
+            <h3 class="fw-bold mt-3 mb-2">Restaurant</h3>
+            <p>Chef berpengalaman menyajikan cita rasa masakan sunda istimewa.</p>
+          </div>
+          <div class="col">
+            <a href="assets/img/projects/projects-3.jpg" target="_blank">
+              <img src="assets/img/projects/projects-3.jpg" class="img-fluid rounded" style="cursor:pointer;">
+            </a>
+            <h3 class="fw-bold mt-3 mb-2">Apartement</h3>
+            <p>Apartemen modern, akses mudah, fasilitas lengkap untuk keluarga</p>
+          </div>
+          <div class="col">
+            <a href="assets/img/projects/projects-4.jpg" target="_blank">
+              <img src="assets/img/projects/projects-4.jpg" class="img-fluid rounded" style="cursor:pointer;">
+            </a>
+            <h3 class="fw-bold mt-3 mb-2">School</h3>
+            <p>Sekolah modern dengan fasilitas lengkap untuk mendukung proses belajar mengajar.</p>
+          </div>
+          <div class="col">
+            <a href="assets/img/projects/projects-5.jpg" target="_blank">
+              <img src="assets/img/projects/projects-5.jpg" class="img-fluid rounded" style="cursor:pointer;">
+            </a>
+            <h3 class="fw-bold mt-3 mb-2">Villa</h3>
+            <p>Villa mewah dengan pemandangan indah dan fasilitas lengkap.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+     <div class="services my-5" id="services">
+        <div class="row">
+          <div class="col-12 text-center py-4">
+            <h2 class="fw-bold mb-4">Layanan Yang Dapat di Berikan</h2>
+          </div>
+        </div>
+        <div class="row justify-content-center align-items-center">
+          <div
+            class="col-12 col-md-6 mb-4 mb-md-0 d-flex justify-content-center"
+          >
+            <!-- Gambar layanan di atas -->
+            <img
+              src="assets/img/services/services-1.jpg"
+              class="img-fluid rounded shadow"
+              style="max-width: 350px"
+            />
+            <img
+              src="assets/img/services/services-2.jpg"
+              class="img-fluid rounded shadow ms-3"
+              style="max-width: 350px"
+            />
+          </div>
+          <div class="col-12 col-md-6">
+            <ul class="list-unstyled fs-5">
+              <li class="mb-2">
+                <i class="fa fa-check-circle text-success me-2"></i>Berkerjasama
+                dengan Design Hebat
+              </li>
+              <li class="mb-2">
+                <i class="fa fa-check-circle text-success me-2"></i>Alat dan SDM
+                yang Berkualitas serta Berpengalaman
+              </li>
+              <li class="mb-2">
+                <i class="fa fa-check-circle text-success me-2"></i>Tersedia
+                Produk - Produk Interior
+              </li>
+              <li class="mb-2">
+                <i class="fa fa-check-circle text-success me-2"></i>90% Dapat
+                Mengerjakan Project sesuai Target
+              </li>
+              <li class="mb-2">
+                <i class="fa fa-check-circle text-success me-2"></i>Harga yang
+                Terjangkau
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+     <div class="FAQ my-5" id="FAQ">
+      <div class="row justify-content-center">
+        <div class="col-lg-10 bg-white rounded shadow p-4">
+          <h3 class="fw-bold">Pertanyaan</h3>
+          <h5 class="fw-semibold mb-4">Yang Biasa di Tanyakan</h5>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="accordion" id="faqAccordion1">
+                <div class="accordion-item mb-2">
+                  <h2 class="accordion-header" id="faq1-heading1">
+                    <button
+                      class="accordion-button fw-semibold bg-warning-subtle"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq1-collapse1"
+                      aria-expanded="true"
+                      aria-controls="faq1-collapse1"
+                    >
+                      Bagaimana Cara Daftarnya?
+                    </button>
+                  </h2>
+                  <div
+                    id="faq1-collapse1"
+                    class="accordion-collapse collapse show"
+                    aria-labelledby="faq1-heading1"
+                    data-bs-parent="#faqAccordion1"
+                  >
+                    <div class="accordion-body bg-warning-subtle">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Repudiandae aliquam magnam, placeat excepturi quisquam
+                      similique mollitia explicabo dolabrius nostrum aspernatur
+                      quas voluptas non accusantium quia architecto obcaecati et
+                      officiis! Dolor.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item mb-2">
+                  <h2 class="accordion-header" id="faq1-heading2">
+                    <button
+                      class="accordion-button collapsed fw-semibold bg-warning-subtle"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq1-collapse2"
+                      aria-expanded="false"
+                      aria-controls="faq1-collapse2"
+                    >
+                      Berapa DP Pembanguannya?
+                    </button>
+                  </h2>
+                  <div
+                    id="faq1-collapse2"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="faq1-heading2"
+                    data-bs-parent="#faqAccordion1"
+                  >
+                    <div class="accordion-body bg-warning-subtle">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Repudiandae aliquam magnam, placeat excepturi quisquam
+                      similique mollitia explicabo dolabrius nostrum aspernatur
+                      quas voluptas non accusantium quia architecto obcaecati et
+                      officiis! Dolor.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item mb-2">
+                  <h2 class="accordion-header" id="faq1-heading3">
+                    <button
+                      class="accordion-button collapsed fw-semibold bg-warning-subtle"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq1-collapse3"
+                      aria-expanded="false"
+                      aria-controls="faq1-collapse3"
+                    >
+                      Apakah Sudah Terverifikasi?
+                    </button>
+                  </h2>
+                  <div
+                    id="faq1-collapse3"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="faq1-heading3"
+                    data-bs-parent="#faqAccordion1"
+                  >
+                    <div class="accordion-body bg-warning-subtle">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Repudiandae aliquam magnam, placeat excepturi quisquam
+                      similique mollitia explicabo dolabrius nostrum aspernatur
+                      quas voluptas non accusantium quia architecto obcaecati et
+                      officiis! Dolor.
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
-            </div>
+            <div class="col-md-6">
+              <div class="accordion" id="faqAccordion2">
+                <div class="accordion-item mb-2">
+                  <h2 class="accordion-header" id="faq2-heading1">
+                    <button
+                      class="accordion-button collapsed fw-semibold bg-warning-subtle"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq2-collapse1"
+                      aria-expanded="false"
+                      aria-controls="faq2-collapse1"
+                    >
+                      Apakah Ada Forum Diskusi?
+                    </button>
+                  </h2>
+                  <div
+                    id="faq2-collapse1"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="faq2-heading1"
+                    data-bs-parent="#faqAccordion2"
+                  >
+                    <div class="accordion-body bg-warning-subtle">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Repudiandae aliquam magnam, placeat excepturi quisquam
+                      similique mollitia explicabo dolabrius nostrum aspernatur
+                      quas voluptas non accusantium quia architecto obcaecati et
+                      officiis! Dolor.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item mb-2">
+                  <h2 class="accordion-header" id="faq2-heading2">
+                    <button
+                      class="accordion-button collapsed fw-semibold bg-warning-subtle"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq2-collapse2"
+                      aria-expanded="false"
+                      aria-controls="faq2-collapse2"
+                    >
+                      Apakah Produk - Produk Interiornya Mahal?
+                    </button>
+                  </h2>
+                  <div
+                    id="faq2-collapse2"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="faq2-heading2"
+                    data-bs-parent="#faqAccordion2"
+                  >
+                    <div class="accordion-body bg-warning-subtle">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Repudiandae aliquam magnam, placeat excepturi quisquam
+                      similique mollitia explicabo dolabrius nostrum aspernatur
+                      quas voluptas non accusantium quia architecto obcaecati et
+                      officiis! Dolor.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item mb-2">
+                  <h2 class="accordion-header" id="faq2-heading3">
+                    <button
+                      class="accordion-button collapsed fw-semibold bg-warning-subtle"
+                      type="button"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#faq2-collapse3"
+                      aria-expanded="false"
+                      aria-controls="faq2-collapse3"
+                    >
+                      Apakah Dapat Menawar Harga?
+                    </button>
+                  </h2>
+                  <div
+                    id="faq2-collapse3"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="faq2-heading3"
+                    data-bs-parent="#faqAccordion2"
+                  >
+                    <div class="accordion-body bg-warning-subtle">
+                      Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                      Repudiandae aliquam magnam, placeat excepturi quisquam
+                      similique mollitia explicabo dolabrius nostrum aspernatur
+                      quas voluptas non accusantium quia architecto obcaecati et
+                      officiis! Dolor.
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </div>
+    <!-- FAQ Section End -->
+
+    <footer class="bg-dark text-light py-5">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-md-5">
+        <h4 class="fw-bold mb-2">Ngoding.</h4>
+        <p class="text-secondary mb-0" style="font-size: 0.97em;">
+          Lorem Ipsum dolor sit amet consectetur adipisicing elit. Officiis obcaecati esse reiciendis perspiciatis! Nulla quibusdam porro laborum doloremque reiciendis earum!
+        </p>
+      </div>
+      <div class="col-md-3">
+        <h6 class="fw-bold mb-3">Menu</h6>
+        <ul class="list-unstyled text-secondary">
+          <li>Home</li>
+          <li>About</li>
+          <li>Projects</li>
+          <li>Services</li>
+          <li>FAQ</li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h6 class="fw-bold mb-3">Contact</h6>
+        <ul class="list-unstyled text-secondary">
+          <li>building@gmail.com</li>
+          <li>+62 1234 5678 901</li>
+          <li>@buildingID (Telegram)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center text-secondary mt-4" style="font-size: 0.97em;">
+      &copy; Copyright 2025 by Nama Lengkap. All Right Reserved.
+    </div>
+  </div>
+</footer>
+
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-      crossorigin="anonymous"
-    ></script>
-
-    <script src="dist/js/script.js"></script>
+      crossorigin="anonymous"></script>
+       <script src="dist/js/script.js"></script>
+       <script>function myFunction() {
+        var x = document.createElement("navbar");
+        x.setAttribute("rel", "stylesheet");
+        x.setAttribute("type", "text/css");
+        x.setAttribute("href", "styles.css");
+        document.head.appendChild(x);
+}
+    </script>
   </body>
 </html>
